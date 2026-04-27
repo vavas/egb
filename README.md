@@ -1,0 +1,1 @@
+egb-go service
